@@ -25,6 +25,18 @@ Este repositorio contiene el sitio web de Overture Maps Argentina Community, con
 
 🌐 **[Visitá nuestro portal](https://overturemaps-ar-community.github.io/portal/)**
 
+## Iniciativas publicadas
+
+- [Overture Maps Meetup 2026](https://overturemaps-ar-community.github.io/meetup-2026/):
+  memoria del primer encuentro presencial de la comunidad en Tandil.
+- [JOSM Overture Maps](https://github.com/overturemaps-ar-community/josm-overturemaps):
+  descubrimiento y comparación de datos Overture como capas de referencia en JOSM.
+- [JOSM GeoParquet](https://github.com/geoverse-dev/josm-geoparquet): soporte
+  GeoParquet reutilizable para capas de referencia en JOSM.
+- [Overture Maps WFS Server](https://github.com/overturemaps-ar-community/overturemaps-wfsserver):
+  experimento de interoperabilidad para servir edificios Overture mediante OGC WFS,
+  PostGIS y GeoServer.
+
 ## Participá de la comunidad
 
 La comunidad está abierta a todas las personas interesadas en los datos geoespaciales abiertos, independientemente de su experiencia técnica o ámbito profesional.

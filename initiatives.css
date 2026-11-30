@@ -1,0 +1,53 @@
+.service {
+  background: linear-gradient(135deg, #071d35 0%, #0a4965 58%, #16a7a4 140%);
+  color: #fff;
+}
+
+.service::before {
+  content: "";
+  position: absolute;
+  inset: -30px;
+  background: repeating-linear-gradient(
+    120deg,
+    transparent 0 25px,
+    #62ddd51b 26px,
+    #62ddd51b 27px
+  );
+  transform: rotate(-8deg);
+}
+
+.service::after {
+  content: "";
+  position: absolute;
+  width: 145px;
+  height: 145px;
+  right: -35px;
+  top: -42px;
+  border: 1px solid #7df0df66;
+  border-radius: 50%;
+  box-shadow: 0 0 0 23px #65ddd514, 0 0 0 50px #65ddd50a;
+}
+
+.service-protocol,
+.service-flow {
+  position: absolute;
+  z-index: 1;
+  left: 22px;
+}
+
+.service-protocol {
+  top: 20px;
+  color: #75eee0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .17em;
+}
+
+.service-flow {
+  bottom: 22px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -.035em;
+  line-height: 1.02;
+}
