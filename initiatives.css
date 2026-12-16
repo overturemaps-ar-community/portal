@@ -35,6 +35,33 @@
   left: 22px;
 }
 
+.population {
+  background:
+    linear-gradient(115deg, rgba(5, 37, 59, .94), rgba(5, 37, 59, .28)),
+    url('https://raw.githubusercontent.com/overturemaps-ar-community/del-radio-censal-al-edificio/main/docs/img/visor_celdas.jpg') center/cover;
+  color: #fff;
+}
+
+.population-top {
+  position: absolute;
+  top: 19px;
+  left: 20px;
+  color: #75e1d5;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+.population-copy {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: .98;
+}
+
 .service-protocol {
   top: 20px;
   color: #75eee0;

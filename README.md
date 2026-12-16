@@ -36,6 +36,9 @@ Este repositorio contiene el sitio web de Overture Maps Argentina Community, con
 - [Overture Maps WFS Server](https://github.com/overturemaps-ar-community/overturemaps-wfsserver):
   experimento de interoperabilidad para servir edificios Overture mediante OGC WFS,
   PostGIS y GeoServer.
+- [Del radio censal al edificio](https://github.com/overturemaps-ar-community/del-radio-censal-al-edificio):
+  caso de uso de Joaquín Di Lorenzo que estima población censal mediante
+  edificios Overture y celdas H3.
 
 ## Participá de la comunidad
 
